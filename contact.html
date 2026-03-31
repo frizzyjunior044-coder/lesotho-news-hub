@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesotho News Hub | Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: linear-gradient(135deg, #fef9f0 0%, #f5efe5 100%); color: #2c3e2f; line-height: 1.6; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    header { background: linear-gradient(135deg, #0f3b2f 0%, #1e5a48 100%); color: white; padding: 20px 0; position: sticky; top: 0; z-index: 1000; box-shadow: 0 8px 25px rgba(0,0,0,0.15); border-bottom: 3px solid #f9b23f; }
+    .header-content { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+    .logo h1 { font-size: 1.8rem; font-weight: 800; background: linear-gradient(135deg, #fff, #f9d56e); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .logo p { font-size: 0.75rem; color: #f9d56e; }
+    nav ul { display: flex; list-style: none; gap: 30px; }
+    nav a { color: white; text-decoration: none; font-weight: 600; padding: 8px 0; transition: all 0.3s ease; position: relative; }
+    nav a:after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: #f9b23f; transition: width 0.3s ease; }
+    nav a:hover:after { width: 100%; }
+    nav a:hover { color: #f9b23f; }
+    main { padding: 50px 0; min-height: 70vh; }
+    .contact-form { background: white; border-radius: 28px; padding: 40px; max-width: 600px; margin: 0 auto; box-shadow: 0 15px 40px rgba(0,0,0,0.08); }
+    .contact-form h2 { color: #1e4a3b; margin-bottom: 10px; }
+    .form-group { margin-bottom: 20px; }
+    input, textarea { width: 100%; padding: 14px 18px; border: 2px solid #e8e0d0; border-radius: 12px; font-family: 'Poppins', sans-serif; transition: border-color 0.3s; }
+    input:focus, textarea:focus { outline: none; border-color: #f9b23f; }
+    .btn { background: linear-gradient(135deg, #1e4a3b, #0f3b2f); color: white; padding: 14px 35px; border: none; border-radius: 50px; font-weight: 600; cursor: pointer; transition: all 0.3s; font-size: 1rem; }
+    .btn:hover { background: linear-gradient(135deg, #f9b23f, #e09d32); color: #1e4a3b; transform: translateY(-2px); }
+    .contact-info { margin-top: 25px; padding: 20px; background: #fef5e8; border-radius: 18px; }
+    footer { background: linear-gradient(135deg, #0a2a21 0%, #0f3b2f 100%); color: #e9e0d0; text-align: center; padding: 40px 0; margin-top: 50px; border-top: 3px solid #f9b23f; }
+    .footer-links { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin: 20px 0; }
+    .footer-links a { color: #f9d56e; text-decoration: none; }
+    .footer-links a:hover { color: white; }
+    @media (max-width: 768px) { .header-content { flex-direction: column; text-align: center; } nav ul { justify-content: center; } .contact-form { padding: 25px; } .container { padding: 0 16px; } }
+    .scroll-top { position: fixed; bottom: 30px; right: 30px; background: #f9b23f; color: #1e4a3b; width: 45px; height: 45px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; opacity: 0; transition: opacity 0.3s; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container header-content">
+    <div class="logo">
+      <h1>🇱🇸 LESOTHO <span style="color:#f9b23f;">NEWS HUB</span></h1>
+      <p>Khotso • Pula • Nala — Stories from the Mountain Kingdom</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="article.html">Article</a></li>
+        <li><a href="multimedia.html">Multimedia</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="contact-form">
+    <h2><i class="fas fa-envelope"></i> Contact Lesotho News Hub</h2>
+    <p style="margin-bottom: 25px;">Based at Limkokwing University, Maseru. We welcome your story ideas.</p>
+    <form id="contactForm" onsubmit="submitForm(event)">
+      <div class="form-group">
+        <input type="text" placeholder="Your Full Name" required>
+      </div>
+      <div class="form-group">
+        <input type="email" placeholder="Email Address" required>
+      </div>
+      <div class="form-group">
+        <textarea rows="4" placeholder="Your Message or Story Idea..."></textarea>
+      </div>
+      <button type="submit" class="btn">Send Message <i class="fas fa-paper-plane"></i></button>
+    </form>
+    <div class="contact-info">
+      <i class="fas fa-map-marker-alt"></i> <strong>Limkokwing University of Creative Technology</strong><br>
+      Maseru, Lesotho — Corner Kingsway & Pioneer Road<br><br>
+      <i class="fas fa-phone"></i> +266 2231 2345<br>
+      <i class="fas fa-envelope"></i> news@lesothonews.ls<br>
+      <i class="fas fa-clock"></i> Monday - Friday: 8:00 AM - 5:00 PM
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p><i class="fas fa-mountain"></i> Lesotho News Hub — Celebrating Basotho Storytelling & Creative Media</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="article.html">Latest News</a>
+      <a href="multimedia.html">Video Reports</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="https://www.gov.ls" target="_blank">Government of Lesotho</a>
+      <a href="https://lestimes.com" target="_blank">Lesotho Times</a>
+    </div>
+    <p style="margin-top: 20px;">© 2025 Limkokwing University of Creative Technology — Maseru, Lesotho</p>
+  </div>
+</footer>
+
+<div class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+  <i class="fas fa-arrow-up"></i>
+</div>
+
+<script>
+  function submitForm(event) {
+    event.preventDefault();
+    alert("Kea leboha! Thank you for contacting Lesotho News Hub. We will respond soon.");
+    event.target.reset();
+  }
+  
+  window.addEventListener('scroll', function() {
+    const btn = document.getElementById('scrollTop');
+    if (window.scrollY > 300) btn.style.opacity = '1';
+    else btn.style.opacity = '0';
+  });
+</script>
+</body>
+</html>

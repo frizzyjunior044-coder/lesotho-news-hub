@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesotho News Hub | Article</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: linear-gradient(135deg, #fef9f0 0%, #f5efe5 100%); color: #2c3e2f; line-height: 1.6; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    header { background: linear-gradient(135deg, #0f3b2f 0%, #1e5a48 100%); color: white; padding: 20px 0; position: sticky; top: 0; z-index: 1000; box-shadow: 0 8px 25px rgba(0,0,0,0.15); border-bottom: 3px solid #f9b23f; }
+    .header-content { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
+    .logo h1 { font-size: 1.8rem; font-weight: 800; background: linear-gradient(135deg, #fff, #f9d56e); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .logo p { font-size: 0.75rem; color: #f9d56e; }
+    nav ul { display: flex; list-style: none; gap: 30px; }
+    nav a { color: white; text-decoration: none; font-weight: 600; padding: 8px 0; transition: all 0.3s ease; position: relative; }
+    nav a:after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: #f9b23f; transition: width 0.3s ease; }
+    nav a:hover:after { width: 100%; }
+    nav a:hover { color: #f9b23f; }
+    main { padding: 50px 0; min-height: 70vh; }
+    .article-page { max-width: 850px; margin: 0 auto; background: white; border-radius: 28px; padding: 40px; box-shadow: 0 15px 40px rgba(0,0,0,0.08); }
+    .badge { background: #f9b23f; color: #1e4a3b; padding: 5px 14px; border-radius: 50px; font-size: 0.7rem; font-weight: 700; display: inline-block; margin-bottom: 15px; letter-spacing: 1px; }
+    .article-page h1 { font-size: 2.2rem; color: #1e4a3b; margin: 15px 0; }
+    .article-page img { width: 100%; border-radius: 20px; margin: 25px 0; }
+    .article-page p { margin-bottom: 18px; color: #444; }
+    .info-box { background: linear-gradient(135deg, #fef5e8, #fff7ed); padding: 20px; border-radius: 20px; margin-top: 25px; border-left: 4px solid #f9b23f; }
+    footer { background: linear-gradient(135deg, #0a2a21 0%, #0f3b2f 100%); color: #e9e0d0; text-align: center; padding: 40px 0; margin-top: 50px; border-top: 3px solid #f9b23f; }
+    .footer-links { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin: 20px 0; }
+    .footer-links a { color: #f9d56e; text-decoration: none; }
+    .footer-links a:hover { color: white; }
+    @media (max-width: 768px) { .header-content { flex-direction: column; text-align: center; } nav ul { justify-content: center; } .article-page { padding: 25px; } .article-page h1 { font-size: 1.6rem; } .container { padding: 0 16px; } }
+    .scroll-top { position: fixed; bottom: 30px; right: 30px; background: #f9b23f; color: #1e4a3b; width: 45px; height: 45px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; opacity: 0; transition: opacity 0.3s; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container header-content">
+    <div class="logo">
+      <h1>🇱🇸 LESOTHO <span style="color:#f9b23f;">NEWS HUB</span></h1>
+      <p>Khotso • Pula • Nala — Stories from the Mountain Kingdom</p>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="article.html">Article</a></li>
+        <li><a href="multimedia.html">Multimedia</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="article-page">
+    <span class="badge" style="background:#1e4a3b; color:#f9b23f;">FEATURE STORY</span>
+    <h1>How Limkokwing University is Shaping Lesotho's Creative Future</h1>
+    <img src="https://picsum.photos/id/20/800/400" alt="Limkokwing University Lesotho">
+    <p><strong>Maseru, Lesotho</strong> — Limkokwing University of Creative Technology has become a beacon for creative media education in the Mountain Kingdom. Students are learning multimedia journalism, film production, animation, and digital storytelling techniques that honor Basotho heritage.</p>
+    <p>The university recently hosted the "Digital Basotho" conference, bringing together media professionals, traditional leaders, and tech entrepreneurs. Discussions focused on using virtual reality to preserve heritage sites like Thaba-Bosiu.</p>
+    <h3 style="margin: 20px 0 10px; color:#1e4a3b;">Media Education Initiatives:</h3>
+    <ul style="margin-left: 20px; margin-bottom: 20px;">
+      <li>Basotho Film Incubator - supporting 10 student documentaries in 2025</li>
+      <li>Community Radio Partnerships across all 10 districts of Lesotho</li>
+      <li>Annual Mountain Storytelling Festival featuring local artists</li>
+      <li>Digital Journalism Lab with industry-standard equipment</li>
+    </ul>
+    <div class="info-box">
+      <i class="fas fa-share-alt"></i> <strong>Explore more:</strong> 
+      <a href="multimedia.html" style="color:#f9b23f; font-weight:600;">Watch video reports</a> | 
+      <a href="gallery.html" style="color:#f9b23f; font-weight:600;">View photo gallery</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <p><i class="fas fa-mountain"></i> Lesotho News Hub — Celebrating Basotho Storytelling & Creative Media</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="article.html">Latest News</a>
+      <a href="multimedia.html">Video Reports</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="https://www.gov.ls" target="_blank">Government of Lesotho</a>
+      <a href="https://lestimes.com" target="_blank">Lesotho Times</a>
+    </div>
+    <p style="margin-top: 20px;">© 2025 Limkokwing University of Creative Technology — Maseru, Lesotho</p>
+  </div>
+</footer>
+
+<div class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+  <i class="fas fa-arrow-up"></i>
+</div>
+
+<script>
+  window.addEventListener('scroll', function() {
+    const btn = document.getElementById('scrollTop');
+    if (window.scrollY > 300) btn.style.opacity = '1';
+    else btn.style.opacity = '0';
+  });
+</script>
+</body>
+</html>
